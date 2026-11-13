@@ -1,0 +1,25 @@
+
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+
+# IDE files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.DotSettings.user
+
+# Temporary files
+*.tmp
+*.log
+
+# Unity generated files
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
