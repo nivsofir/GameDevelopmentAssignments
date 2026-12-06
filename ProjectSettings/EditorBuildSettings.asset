@@ -8,6 +8,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Assignment_01.unity
     guid: 4fcde790d2dc18a44bd7e258684807e3
+  - enabled: 1
+    path: Assets/Scenes/Assignment_02.unity
+    guid: d763f3b00cc1e0d418104448d1900777
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
